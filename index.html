@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Repertoire</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Louis' Cooking Repertoire</h1>
+            <p class="tagline">Carefully curated recipes for any occasion.</p>
+        </header>
+
+        <div class="main-content">
+            <aside class="sidebar">
+                <div class="controls">
+                    <input type="text" class="search-bar" id="searchBar" placeholder="Search recipes...">
+                    
+                    <div class="filters">
+                        <div class="filter-group">
+                            <label for="categoryFilter">Category</label>
+                            <select id="categoryFilter">
+                                <option value="all">All Categories</option>
+                                <option value="breakfast">Breakfast</option>
+                                <option value="lunch">Lunch</option>
+                                <option value="dinner">Dinner</option>
+                                <option value="dessert">Dessert</option>
+                                <option value="snack">Snack</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="difficultyFilter">Difficulty</label>
+                            <select id="difficultyFilter">
+                                <option value="all">All Levels</option>
+                                <option value="easy">Easy</option>
+                                <option value="medium">Medium</option>
+                                <option value="hard">Hard</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label for="timeFilter">Cooking Time</label>
+                            <select id="timeFilter">
+                                <option value="all">Any Time</option>
+                                <option value="15">Under 15 min</option>
+                                <option value="30">Under 30 min</option>
+                                <option value="60">Under 1 hour</option>
+                                <option value="61">Over 1 hour</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="recipe-container">
+                <div class="recipe-grid" id="recipeGrid"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
